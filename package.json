@@ -1,0 +1,23 @@
+{
+  "name": "com.flappy.external-app-manager",
+  "version": "1.0.0",
+  "displayName": "External App Manager",
+  "description": "A Unity editor tool to manage external applications. Supports adding, removing, and launching any type of files with custom names, while persisting settings between sessions.",
+  "unity": "2020.3",
+  "unityRelease": "0f1",
+  "author": {
+    "name": "flappy",
+    "url": "https://github.com/flappyzheng"
+  },
+  "keywords": [
+    "external apps",
+    "app manager",
+    "editor tool",
+    "utility",
+    "file launcher"
+  ],
+  "license": "MIT",
+  "dependencies": {},
+  "hideInEditor": false
+}
+    
