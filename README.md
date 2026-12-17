@@ -63,7 +63,7 @@
 
 本仓库内置了给 AI 编码助手用的技能包 [`Plugins~/external-app-manager/`](Plugins~/external-app-manager/README.md)。把下面这句话原样发给任意 AI 助手即可自动安装：
 
-> 按照 https://github.com/flappyzheng/ExternalAppManager/blob/main/Plugins~/external-app-manager/README.md 里的说明，帮我安装 External App Manager 的 AI skill 和 Unity 包。
+> 按照 https://github.com/flappyzheng/ExternalAppManager/blob/master/Plugins~/external-app-manager/README.md 里的说明，帮我安装 External App Manager 的 AI skill 和 Unity 包。
 
 ## 数据存储位置
 

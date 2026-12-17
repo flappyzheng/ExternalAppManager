@@ -12,7 +12,7 @@
 
 把下面这句话原样发给任意 AI 助手：
 
-> 按照 https://github.com/flappyzheng/ExternalAppManager/blob/main/Plugins~/external-app-manager/README.md 里的说明，帮我安装 External App Manager 的 AI skill 和 Unity 包。
+> 按照 https://github.com/flappyzheng/ExternalAppManager/blob/master/Plugins~/external-app-manager/README.md 里的说明，帮我安装 External App Manager 的 AI skill 和 Unity 包。
 
 AI 会自行：拉取 `Plugins~/external-app-manager/skills/external-app-manager/` → 先问你是装到项目级还是用户级 → 删除同名旧版本 → 复制到对应 skills 目录 → 告诉你安装路径和是否需要重启。装好后直接提「External App Manager」或「外部应用管理」就会自动触发。
 
