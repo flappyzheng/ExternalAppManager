@@ -20,6 +20,9 @@
 - 程序集改为 `Editor` 平台限定（此前虽用 `#if UNITY_EDITOR` 包裹，但仍会参与全平台程序集定义）；
 - 清理 `try/finally` 包裹的嵌套布局代码，统一 `using` 作用域，缓存 GUIStyle 与图标，移除无效的 `_needsRepaint` 逻辑。
 
+### 文档
+- 新增 `Plugins~/external-app-manager/` AI 技能包（`SKILL.md` + 一句话 Agent 安装说明），支持 Claude Code / Codex / Cursor / Copilot 等。
+
 ### 界面
 - 重新设计工具栏：应用计数、搜索框、添加/清除按钮；
 - 添加区域改为卡片式表单，字段标签对齐，添加后自动收起；
