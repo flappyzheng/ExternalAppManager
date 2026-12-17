@@ -1,8 +1,10 @@
 {
     "name": "ExternalAppManager",
-    "rootNamespace": "",
+    "rootNamespace": "ExternalAppManager.Editor",
     "references": [],
-    "includePlatforms": [],
+    "includePlatforms": [
+        "Editor"
+    ],
     "excludePlatforms": [],
     "allowUnsafeCode": false,
     "overrideReferences": false,

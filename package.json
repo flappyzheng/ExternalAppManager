@@ -1,8 +1,8 @@
 {
   "name": "com.flappy.external-app-manager",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "displayName": "External App Manager",
-  "description": "A Unity editor tool to manage external applications. Supports adding, removing, and launching any type of files with custom names, while persisting settings between sessions.",
+  "description": "A Unity editor tool to manage external applications. Add any file, folder or script (.exe / .bat / .ps1 / .lnk / .app) with a custom name and optional arguments, launch it with one click, locate it in the file manager, search, reorder, and persist settings per project.",
   "unity": "2020.3",
   "unityRelease": "0f1",
   "author": {
@@ -20,4 +20,3 @@
   "dependencies": {},
   "hideInEditor": false
 }
-    
